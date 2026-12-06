@@ -2,31 +2,26 @@
 
 ## Commercial game and brand
 
-The game and its marks belong to their respective rights holders. A public repository must not contain game executables or dumps, game-derived recompilation/decompilation output, assets, audio, video, saves, extracted shaders, private keys, package secrets, or raw logs. The README tells each user to provide their own dump and states that the project is independent.
+The game and its marks belong to their respective rights holders. This repository excludes game executables or dumps, game-derived recompilation output, assets, audio, video, saves, extracted shaders, package secrets, and raw logs. The README tells each user to provide their own lawful dump and states that the project is independent.
 
 ## Open project and dependencies
 
-- [ReXGlue SDK](https://github.com/rexglue/rexglue-sdk): local checkout `v0.12.0-672-g880528c8`; its upstream license is a BSD 3-Clause-style license. That license does not automatically license the game-derived output or all port code.
-- [Base/reference project](https://github.com/rexglue/rexglue-sdk): attribution is required; see the upstream license and notices before redistributing any copied or derived source.
-- The full dependency inventory and license compatibility must be checked for each source file and packaged component before publication.
+- [ReXGlue SDK](https://github.com/rexglue/rexglue-sdk): local checkout `v0.12.0-672-g880528c8`; its upstream license is BSD 3-Clause. That license does not automatically license game-derived output or all port code.
+- SDL Android support code and the SDL native library retain their upstream zlib license and notices; they are referenced but not included in this packet.
+- The `rexhid` JNI library, custom SDL gyro bridge, AndroidX, and Material Components remain under their own upstream terms and are not bundled here.
+- A full dependency inventory and compatibility review is still required before a complete source or app release.
 
-## Contents of this folder
+## Contents of this packet
 
-This review packet contains audit documentation, the startup-support source patch, and a catalog of log metadata. Raw logs and game files were not copied. The project author selected GPL-2.0-or-later for original project-specific code. This does not relicense game-derived material or third-party code.
+This packet contains selected active app Java files, README/audit documentation, a source patch, and log metadata. It excludes build files/resources, SDL source, native libraries, generated game-derived code, game data, APKs, and raw logs. The project author states that the selected app-layer code is original and chose GPL-2.0-or-later for it; this does not relicense dependencies or game-derived material.
 
-## Release gate
+## License scope and release gate
 
-- Original project-specific code license: **GPL-2.0-or-later**, within the scope below.
-- Commercial game content: **excluded**.
-- This packet does not contain complete buildable source. Its LICENSE applies only to the original project-specific code, not game content or third-party files.
-- A separate source and license audit is required before distributing any code.
+- Original app-layer code in `app/src/main/java/com/riderecomp/game/`: **GPL-2.0-or-later**, as stated in [LICENSE](LICENSE).
+- Commercial game content and generated/recompiled game code: **excluded and not covered**.
+- This repository is not a complete buildable source tree or playable release.
+- No RIDE 1 APK is included; the build and native library source were not confirmed in this review.
 
+## Attribution
 
-## Selected license scope
-
-ElfoMagico97 selected GNU GPL-2.0-or-later for original project-specific code. Existing third-party licenses and notices remain in force. Commercial game files, generated/recompiled game-derived code, and assets are excluded and are not licensed by this project. The APKs remain unreleased until their included native components are cleared.
-
-
-## Android package scope
-
-The license applies to the project-specific Android app package app/src/main/java/com/riderecomp/game/ in the local build tree, including the launcher dialog. The rest of the build tree, generated game-derived source, and bundled dependencies require their own license review.
+Retain ReXGlue and SDL license notices for any SDK components later included. Trademarks and game copyrights belong to their respective owners. The donation request is voluntary and is not a license condition.

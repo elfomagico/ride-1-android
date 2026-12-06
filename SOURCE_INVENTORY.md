@@ -1,20 +1,29 @@
 # Source inventory — RIDE 1
 
-## Local review copy
+## Included app-layer source subset
 
-`source-review/` contains only the active host-side C++ entry files, CMake file, and project manifest copied for private review. It is ignored by this documentation repository and must not be pushed as-is.
+The review packet includes the following active project-specific Java files under `app/src/main/java/com/riderecomp/game/`:
 
-The active C++ sources refer to generated output produced from a commercial game's executable. Those generated files and the executable are not copied. The local original has 637 files in its generated-output tree; they are excluded from the public package because their rights have not been established.
+- `GameOptions.java`
+- `LauncherActivity.java`
+- `Menu.java`
+- `RideGameActivity.java`
+- `SegmentedControl.java`
+- `TouchControlsView.java`
 
-The app-package launcher code is licensed GPL-2.0-or-later per ElfoMagico97; the exact source change is in patches/startup-support.patch. The source root now has a scoped LICENSE. Generated game code remains excluded and is not covered. ReXGlue and Android/SDL dependencies retain their own upstream licenses: https://github.com/rexglue/rexglue-sdk.
+These source files carry GPL-2.0-or-later notices. The packet does not include SDL Java sources, Android manifest/resources/build configuration, ReXGlue native libraries, generated/recompiled engine output, or game data. `RideGameActivity` depends on SDL and `RideGyro`; `Menu` uses Material Components; `TouchControlsView` calls the external `rexhid` JNI library. Those dependencies are not bundled here.
+
+## Private local review material not uploaded
+
+`source-review/` contains selected host-side C++ entry files, CMake metadata, and a project manifest copied for private review. It remains ignored by this review repository and was not uploaded. The active C++ sources refer to generated output produced from a commercial game executable. The local generated-output tree has 637 files; the generated files and executable are excluded because their redistribution rights have not been established.
 
 ## Content intentionally excluded
 
-- Game executable/dump and extracted assets.
-- Generated/recompiled game code and generated metadata.
-- APKs, shared libraries, shader dumps, saves, build products, and raw logs.
-- Backup source files and machine-local paths/configuration.
+- XEX/game dump, extracted assets, and game-derived/recompiled output.
+- SDL and other third-party source or binaries, native `.so` files, and title-specific game libraries.
+- APKs, icons/artwork, build outputs, logs, saves, and device-specific files.
+- Backup source files and machine-local configuration.
 
 ## Git history
 
-The original project folder had no `.git`; these files' modification times are not a reliable substitute for historical source commits. The source build folder had no Git history. This review repository records documentation and the launcher patch only; it does not recreate historical source commits.
+The original source folder had no `.git`; its file dates are not a substitute for source history. This review repository records documentation and the selected app-layer source snapshot only. It does not recreate historical code commits or claim to be a complete build.
