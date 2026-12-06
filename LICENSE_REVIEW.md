@@ -20,7 +20,7 @@ This packet contains selected active app Java files, README/audit documentation,
 - Original app-layer code in `app/src/main/java/com/riderecomp/game/`: **GPL-2.0-or-later**, as stated in [LICENSE](LICENSE).
 - Commercial game content and generated/recompiled game code: **excluded and not covered**.
 - This repository is not a complete buildable source tree or playable release.
-- No RIDE 1 APK is included; the build and native library source were not confirmed in this review.
+- The 1.0.1 review APK is not in the repository. The build was confirmed, but its libmain.so contains title-specific game-derived code. The app's GPL does not cover that code; see APK_REVIEW.md. Do not publish it as a public release until the rights scope is confirmed.
 
 ## Attribution
 
