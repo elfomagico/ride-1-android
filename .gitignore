@@ -1,0 +1,16 @@
+/source-review/
+/logs/
+/assets/
+/generated/
+/out/
+*.log
+*.xex
+*.elf
+*.self
+*.sprx
+*.prx
+*.psarc
+*.pak
+*.apk
+*.bin
+*.dmp
