@@ -1,0 +1,42 @@
+--- a/app/src/main/java/com/riderecomp/game/LauncherActivity.java
++++ b/app/src/main/java/com/riderecomp/game/LauncherActivity.java
+@@ -1,6 +1,10 @@
+ package com.riderecomp.game;
+ 
++// SPDX-License-Identifier: GPL-2.0-or-later
++// Original Android launcher code licensed by ElfoMagico97.
++
+ import android.app.Activity;
++import android.app.AlertDialog;
+ import android.content.Intent;
+ import android.content.SharedPreferences;
+ import android.database.Cursor;
+@@ -31,6 +35,7 @@
+     private static final int MODE_STRETCH = 1;
+     private static final int MODE_16_9 = 2;
+     private static final int REQ_PICK_ZIP = 100;
++    private static final String SUPPORT_URL = "https://livepix.gg/elfomagico";
+ 
+     private SharedPreferences prefs;
+     private TextView driverStatus;
+@@ -218,8 +223,20 @@
+         android.widget.ScrollView sv = new android.widget.ScrollView(this);
+         sv.addView(root);
+         setContentView(sv);
++        showSupportDialog();
+     }
+ 
++    private void showSupportDialog() {
++        new AlertDialog.Builder(this)
++                .setTitle("Apoie este projeto")
++                .setMessage("Este aplicativo independente é desenvolvido por ElfoMagico97. Se quiser apoiar o desenvolvimento, faça uma doação pelo LivePix.")
++                .setPositiveButton("Doar pelo LivePix", (dialog, which) -> {
++                    Intent donate = new Intent(Intent.ACTION_VIEW, Uri.parse(SUPPORT_URL));
++                    startActivity(donate);
++                })
++                .setNegativeButton("Continuar", (dialog, which) -> dialog.dismiss())
++                .show();
++    }
+     private void setTurnipFlag(boolean use) {
+         try {
+             File dir = getExternalFilesDir(null);

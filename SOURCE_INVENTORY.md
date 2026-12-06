@@ -6,7 +6,7 @@
 
 The active C++ sources refer to generated output produced from a commercial game's executable. Those generated files and the executable are not copied. The local original has 637 files in its generated-output tree; they are excluded from the public package because their rights have not been established.
 
-No root project license was found for these port-specific files. Confirm authorship and redistribution rights before selecting a license or publishing any source. The ReXGlue SDK is an external dependency under its own upstream license: https://github.com/rexglue/rexglue-sdk.
+The app-package launcher code is licensed GPL-2.0-or-later per ElfoMagico97; the exact source change is in patches/startup-support.patch. The source root now has a scoped LICENSE. Generated game code remains excluded and is not covered. ReXGlue and Android/SDL dependencies retain their own upstream licenses: https://github.com/rexglue/rexglue-sdk.
 
 ## Content intentionally excluded
 
@@ -17,4 +17,4 @@ No root project license was found for these port-specific files. Confirm authors
 
 ## Git history
 
-The original project folder had no `.git`; these files' modification times are not a reliable substitute for historical source commits. The Git history here records documentation commits only.
+The original project folder had no `.git`; these files' modification times are not a reliable substitute for historical source commits. The source build folder had no Git history. This review repository records documentation and the launcher patch only; it does not recreate historical source commits.

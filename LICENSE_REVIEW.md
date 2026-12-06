@@ -12,10 +12,21 @@ The game and its marks belong to their respective rights holders. A public repos
 
 ## Contents of this folder
 
-Only audit documentation and a catalog of local log filenames, modification times, and sizes. Raw logs and game files were not copied. No new license is applied to the port until authorship and redistribution rights are established.
+This review packet contains audit documentation, the startup-support source patch, and a catalog of log metadata. Raw logs and game files were not copied. The project author selected GPL-2.0-or-later for original project-specific code. This does not relicense game-derived material or third-party code.
 
 ## Release gate
 
-- Port source license: **pending**.
+- Original project-specific code license: **GPL-2.0-or-later**, within the scope below.
 - Commercial game content: **excluded**.
-- GitHub visibility: **not set on this local review packet**.
+- This packet does not contain complete buildable source. Its LICENSE applies only to the original project-specific code, not game content or third-party files.
+- A separate source and license audit is required before distributing any code.
+
+
+## Selected license scope
+
+ElfoMagico97 selected GNU GPL-2.0-or-later for original project-specific code. Existing third-party licenses and notices remain in force. Commercial game files, generated/recompiled game-derived code, and assets are excluded and are not licensed by this project. The APKs remain unreleased until their included native components are cleared.
+
+
+## Android package scope
+
+The license applies to the project-specific Android app package app/src/main/java/com/riderecomp/game/ in the local build tree, including the launcher dialog. The rest of the build tree, generated game-derived source, and bundled dependencies require their own license review.

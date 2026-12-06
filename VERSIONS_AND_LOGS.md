@@ -23,3 +23,11 @@ Only file metadata is cataloged. Raw logs remain in their private original locat
 | 2026-12-01 22:02 | ride_novo.log | 4.147.464 |
 
 Total cataloged: **5 log file(s)**.
+
+
+## Current app update
+
+- Android package metadata previously observed: 1.0 (versionCode 1; observed package metadata).
+- Base: ReXGlue v0.12.0.
+- 2026-12-06 source change: startup LivePix prompt and original-code license scope recorded in the changelog.
+- Release version: unchanged; no APK was rebuilt for this source update.
