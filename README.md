@@ -13,11 +13,11 @@ This packet includes selected active Java files under `app/src/main/java/com/rid
 
 ## Game files and installation
 
-No APK is included. If a rights-cleared ARM64 APK is supplied privately later, install that build on a compatible Android device. The reviewed Android launcher has a file picker for an optional Turnip GPU-driver ZIP, not a game-folder picker. The exact native game-data path and expected folder layout could not be confirmed from the available source subset, so this README does not guess a location. Each user must provide their own lawful game copy and dump; this project does not provide or host game files.
+No APK is attached to GitHub. A local 1.0.1 review APK exists, but it is not cleared for distribution; see [APK_REVIEW.md](APK_REVIEW.md). The reviewed Android launcher has a file picker for an optional Turnip GPU-driver ZIP, not a game-folder picker. The exact native game-data path and expected folder layout could not be confirmed from the available source subset, so this README does not guess a location. Each user must provide their own lawful game copy and dump; this project does not provide or host game files.
 
 ## Status
 
-Detected versions and the local log catalog are in [VERSIONS_AND_LOGS.md](VERSIONS_AND_LOGS.md). The 1.0.1 Android APK candidate is local-only and its archive/content review is in [APK_REVIEW.md](APK_REVIEW.md). The 1.0.1 Android APK candidate is local-only and its archive/content review is in [APK_REVIEW.md](APK_REVIEW.md). This packet makes no unverified playability or performance claims. No APK was rebuilt or tested for this update.
+Detected versions and the local log catalog are in [VERSIONS_AND_LOGS.md](VERSIONS_AND_LOGS.md). The 1.0.1 Android APK candidate is local-only and its archive/content review is in [APK_REVIEW.md](APK_REVIEW.md). This packet makes no unverified playability or performance claims. The APK build passed, but no Android device install or play test was performed.
 
 ## Startup support prompt
 
