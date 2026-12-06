@@ -27,7 +27,8 @@ Total cataloged: **5 log file(s)**.
 
 ## Current app update
 
-- Android package metadata previously observed: 1.0 (versionCode 1; observed package metadata).
-- Base: ReXGlue v0.12.0.
-- 2026-12-06 source change: startup LivePix prompt and original-code license scope recorded in the changelog.
-- Release version: unchanged; no APK was rebuilt for this source update.
+- Review build: Android app version 1.0.1 (versionCode 2), ARM64 debug APK built on 2026-12-06.
+- Build passed; archive was statically inspected. No device install/play test.
+- APK remains in local release-review/ and is not included in the GitHub repository.
+- The APK includes title-specific recompiled game code in libmain.so; see APK_REVIEW.md. It is not approved as a public release.
+

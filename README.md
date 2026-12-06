@@ -17,7 +17,7 @@ No APK is included. If a rights-cleared ARM64 APK is supplied privately later, i
 
 ## Status
 
-Detected versions and the local log catalog are in [VERSIONS_AND_LOGS.md](VERSIONS_AND_LOGS.md). This packet makes no unverified playability or performance claims. No APK was rebuilt or tested for this update.
+Detected versions and the local log catalog are in [VERSIONS_AND_LOGS.md](VERSIONS_AND_LOGS.md). The 1.0.1 Android APK candidate is local-only and its archive/content review is in [APK_REVIEW.md](APK_REVIEW.md). The 1.0.1 Android APK candidate is local-only and its archive/content review is in [APK_REVIEW.md](APK_REVIEW.md). This packet makes no unverified playability or performance claims. No APK was rebuilt or tested for this update.
 
 ## Startup support prompt
 
