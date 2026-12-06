@@ -2,7 +2,7 @@
 
 ## Commercial game and brand
 
-The game and its marks belong to their respective rights holders. This repository excludes game executables or dumps, game-derived recompilation output, assets, audio, video, saves, extracted shaders, package secrets, and raw logs. The README tells each user to provide their own lawful dump and states that the project is independent.
+The game and its marks belong to their respective rights holders. The Git repository excludes game executables or dumps, game-derived recompilation output, assets, audio, video, saves, extracted shaders, package secrets, and raw logs. The README tells each user to provide their own lawful dump and states that the project is independent. The separate private prerelease APK does include title-specific recompiled code; see [APK_REVIEW.md](APK_REVIEW.md).
 
 ## Open project and dependencies
 
@@ -13,14 +13,14 @@ The game and its marks belong to their respective rights holders. This repositor
 
 ## Contents of this packet
 
-This packet contains selected active app Java files, README/audit documentation, a source patch, and log metadata. It excludes build files/resources, SDL source, native libraries, generated game-derived code, game data, APKs, and raw logs. The project author states that the selected app-layer code is original and chose GPL-2.0-or-later for it; this does not relicense dependencies or game-derived material.
+This packet contains selected active app Java files, README/audit documentation, a source patch, and log metadata. It excludes build files/resources, SDL source, native libraries, generated game-derived code, game data, APKs, and raw logs. The project author states that the selected app-layer code is original and chose GPL-2.0-or-later for it; this does not relicense dependencies or game-derived material. The APK and selected app-source ZIP are attached to the private release, not committed to the Git tree.
 
 ## License scope and release gate
 
 - Original app-layer code in `app/src/main/java/com/riderecomp/game/`: **GPL-2.0-or-later**, as stated in [LICENSE](LICENSE).
-- Commercial game content and generated/recompiled game code: **excluded and not covered**.
+- Commercial game content and generated/recompiled game code: **excluded and not covered** by this license.
 - This repository is not a complete buildable source tree or playable release.
-- The 1.0.1 review APK is not in the repository. The build was confirmed, but its libmain.so contains title-specific game-derived code. The app's GPL does not cover that code; see APK_REVIEW.md. Do not publish it as a public release until the rights scope is confirmed.
+- The 1.0.1 APK is attached to a private test prerelease. It contains title-specific game-derived code in `libmain.so`; the app's GPL does not cover that code. Private visibility and a BYOG requirement do not establish rights or clear it for public redistribution. See [APK_REVIEW.md](APK_REVIEW.md).
 
 ## Attribution
 
