@@ -19,6 +19,10 @@ To play with the port, each user must obtain their own lawful copy of the game a
 
 Detected versions and the local log catalog are in [VERSIONS_AND_LOGS.md](VERSIONS_AND_LOGS.md). Build and installation instructions will be added only after the complete source and requirements are confirmed. This packet makes no unverified playability or performance claims.
 
+## Support
+
+To support the project author: [LivePix](https://livepix.gg/elfomagico).
+
 ## Trademarks and attribution
 
 The game name is used only to identify the compatibility target. Trademarks and game copyrights belong to their respective owners. This independent project is not affiliated with, sponsored by, or endorsed by them. Software credits and license boundaries are in [LICENSE_REVIEW.md](LICENSE_REVIEW.md).
