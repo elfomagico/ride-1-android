@@ -1,6 +1,6 @@
 # APK candidate review — RIDE 1
 
-**Status:** local review candidate only. This APK is not tracked in Git and has not been uploaded to a GitHub release. The repository remains private.
+**Status:** local release candidate. The private GitHub draft `v1.0.1-test.1` is saved without assets; the APK and source ZIP have not been uploaded. The repository remains private.
 
 ## Build
 
