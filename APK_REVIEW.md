@@ -15,7 +15,7 @@
 
 ## Rights and content finding
 
-The APK includes `lib/arm64-v8a/libmain.so`, a title-specific native library built from this project's generated ReXGlue sources. The native project's CMake configuration invokes the ReXGlue project generator with `OUTPUT_DIR generated/default`; its local build consumed the owner's `assets/default.xex`, and the generated source tree has 637 files. Therefore the APK omits the original executable and game assets, but it does contain compiled, game-specific recompiled code. The app's GPL-2.0-or-later notice does not grant rights to that game-derived code.
+The APK includes `lib/arm64-v8a/libmain.so`, a title-specific native library built from this project's generated ReXGlue sources. The native project's CMake configuration invokes the ReXGlue project generator with `OUTPUT_DIR generated/default`; its local build consumed a locally supplied `assets/default.xex`, and the generated source tree has 637 files. Therefore the APK omits the original executable and game assets, but it does contain compiled, game-specific recompiled code. The app's GPL-2.0-or-later notice does not grant rights to that game-derived code.
 
 This BYOG release model is used by some public recompilation projects, including projects whose APK contains recompiled program code but excludes game assets. Other projects instead require users to build game-specific code locally and explicitly prohibit sharing it. Those examples show that the workflows differ; they do not establish rights for this particular binary. Keep this candidate local/private until the distribution decision and rights scope are confirmed. Do not describe it as a generic launcher APK.
 
