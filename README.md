@@ -23,6 +23,10 @@ Detected versions and the local log catalog are in [VERSIONS_AND_LOGS.md](VERSIO
 
 To support the project author: [LivePix](https://livepix.gg/elfomagico).
 
+## Twitch
+
+Follow on Twitch: [ElfoMagico97](https://www.twitch.tv/elfomagico97).
+
 ## Trademarks and attribution
 
 The game name is used only to identify the compatibility target. Trademarks and game copyrights belong to their respective owners. This independent project is not affiliated with, sponsored by, or endorsed by them. Software credits and license boundaries are in [LICENSE_REVIEW.md](LICENSE_REVIEW.md).
